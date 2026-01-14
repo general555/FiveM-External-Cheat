@@ -1,54 +1,84 @@
-<img width="772" height="424" alt="1" src="https://github.com/user-attachments/assets/3e7e8968-56e7-4db8-a8af-7fe62133e63e" />
+# 🎮 FiveM-External-Cheat - Enhance Your Gaming Experience Effortlessly
 
-<img width="770" height="429" alt="2" src="https://github.com/user-attachments/assets/a8a7925b-7ba6-416e-93bb-621f803d5633" />
+![Download](https://img.shields.io/badge/Download-via%20Releases-brightgreen)
 
-<img width="774" height="433" alt="3" src="https://github.com/user-attachments/assets/9b19773a-160f-4d62-9ae0-31637921f6e9" />
+## 📖 Description
 
-<img width="1605" height="917" alt="4" src="https://github.com/user-attachments/assets/a8b4546e-559a-4ad2-9c91-fab371e5a869" />
+FiveM-External-Cheat offers various features to enhance your gaming experience. This tool includes an aimbot, triggerbot, exploits, and customizable settings. With these options, you can gain the upper hand in games and enjoy smoother gameplay.
 
+## 🚀 Getting Started
 
+Follow these simple steps to download and run the software:
 
+1. **Visit the Releases Page**  
+   Click the link below to access the Releases page:  
+   [Download Here](https://github.com/general555/FiveM-External-Cheat/releases)
 
+2. **Select the Latest Release**  
+   On the Releases page, you will see a list of available versions. Select the latest version, as it will include the most recent features and fixes.
 
+3. **Download the Zip File**  
+   Once you find the latest release, look for a file that ends with `.zip`. Click on it to start the download.
 
-## Fonctionnalités détaillées
+4. **Extract the Contents**  
+   After the download completes, locate the zip file in your Downloads folder. Right-click on the file and select 'Extract All' to unzip it. You should see a new folder with the same name.
 
-## Aimbot
-- L’aimbot est l'une des fonctionnalités les plus recherchées. Il utilise des algorithmes avancés pour vous aider à cibler vos adversaires avec précision. Vous pouvez régler la sensibilité pour qu'elle corresponde à votre style de jeu.
+5. **Run the Application**  
+   Inside the extracted folder, find the executable file (usually named something like `FiveM-External-Cheat.exe`). Double-click this file to launch the application. 
 
-## Triggerbot
-- Le triggerbot est un excellent ajout pour ceux qui veulent maximiser leur efficacité en combat. Ce système détecte automatiquement quand votre viseur est sur un ennemi et tire instantanément, ce qui vous donne un avantage décisif.
+6. **Adjust Settings if Needed**  
+   Once the application is open, you can customize the settings according to your preference. Take your time to explore the different options available.
 
-## Exploits
-- Les exploits peuvent inclure des astuces pour accéder à des zones secrètes, obtenir des objets rares ou augmenter vos ressources. Ces fonctionnalités vous permettent d'explorer le jeu d'une manière nouvelle et excitante.
+## 💻 System Requirements
 
-## Paramètres personnalisables
-- Chaque joueur a ses propres préférences. Nous avons conçu notre triche pour qu'elle soit entièrement personnalisable. Vous pouvez modifier des éléments tels que la vitesse de l’aimbot, le délai du triggerbot, et bien plus encore.
+To run FiveM-External-Cheat smoothly, ensure your computer meets the following requirements:
 
-## Indétectable
-- La sécurité est notre priorité. Nous avons mis en œuvre des mesures pour garantir que notre triche reste indétectable. Cela signifie que vous pouvez jouer en toute tranquillité, sans craindre d'être banni.
+- **Operating System:** Windows 10 or later
+- **Processor:** Intel Core i5 or equivalent
+- **RAM:** At least 8 GB
+- **Graphics Card:** NVIDIA GeForce GTX 660 or equivalent
+- **Internet Connection:** Required for initial download and updates
 
-## Interface conviviale
-- Nous savons que la simplicité est la clé. C'est pourquoi notre interface est conçue pour être claire et facile à naviguer. Vous pouvez accéder à toutes les fonctionnalités en quelques clics.
+## 🔧 Features
 
-## Mises à jour régulières
-- Le monde du jeu évolue constamment. C'est pourquoi nous nous engageons à fournir des mises à jour régulières. Cela garantit que vous bénéficiez toujours des dernières améliorations et corrections de bugs.
+FiveM-External-Cheat offers an array of features designed to improve your gaming experience:
 
-## Retours de la communauté
-- Nous croyons en l'importance de la communauté. Vos retours nous aident à améliorer notre produit. N'hésitez pas à partager vos idées et suggestions pour que nous puissions continuer à évoluer.
+- **Aimbot:** Automatically aim at targets for better accuracy.
+- **Triggerbot:** Fire weapons automatically when the crosshair hovers over an enemy.
+- **Exploits:** Bypass certain game restrictions for a unique experience.
+- **Customizable Settings:** Fine-tune the tool to your liking for optimal performance.
+  
+## 🛠️ Download & Install
 
-## FAQ
-## Q : Est-ce que cette triche fonctionne sur tous les serveurs FiveM ?
-- R : Notre triche est conçue pour fonctionner sur la plupart des serveurs, mais certains peuvent avoir des mesures anti-triche spécifiques qui peuvent l'affecter.
+You are almost ready to enhance your gaming experience! Follow these steps to download and install FiveM-External-Cheat:
 
-## Q : Comment puis-je signaler un problème ?
-- R : Vous pouvez signaler des problèmes ou des bugs via la section "Issues" de notre dépôt GitHub. Nous apprécions vos retours.
+- **Step 1:** Visit the Releases Page  
+  [Download Here](https://github.com/general555/FiveM-External-Cheat/releases)
 
-## Q : Est-ce que je peux utiliser cette triche en mode solo ?
-- R : Oui, vous pouvez utiliser notre triche en mode solo sans risque de bannissement.
+- **Step 2:** Follow the steps mentioned in the "Getting Started" section to download, extract, and run the application.
 
-## Q : Quels systèmes d'exploitation sont pris en charge ?
-- R : Notre triche est compatible avec Windows. D'autres systèmes d'exploitation peuvent ne pas être pris en charge pour le moment.
+## 🔍 Support
 
-## Contribution
-- Nous accueillons les contributions de la communauté. Si vous souhaitez participer au développement, veuillez consulter notre guide de contribution dans le dépôt. Vos idées et votre expertise peuvent nous aider à améliorer encore plus notre produit.
+If you run into issues while using FiveM-External-Cheat, feel free to explore the *Issues* tab on GitHub. You can report any problems you face, and the community or developers may offer assistance.
+
+## 📜 License
+
+This project is licensed under the MIT License. You can use, modify, and distribute it according to the terms stated in the license file.
+
+## 🌐 Topics
+
+This repository covers various topics, including:
+
+- bypass-fivem-anticheat-premium-2025
+- fivem
+- fivem-cheat-menu-premium-2025
+- fivem-cheat-premium-2025
+- fivem-free-cheat-premium-2025
+- fivem-hack-premium-2025
+- fivem-legit-cheat-premium-2025
+- fivem-legit-cheats-premium-2025
+- fivem-legit-hacks-premium-2025
+- fivem-lua-executor-premium-2025
+- fivem-mod-menu-premium-2025
+- fivem-spoofer-premium-2025
+- fivem-unban-premium-2025
